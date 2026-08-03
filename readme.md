@@ -10,6 +10,11 @@ Currently building products around AI, automation, marketing workflows, and deve
 
 ## Projects
 
+### Slopdar
+Scans websites for AI-generated fingerprints and helps developers identify and fix AI slop before shipping.
+
+🌐 https://slopdar.com
+
 ### Noonlaunch
 Platform focused on helping founders launch products with better messaging, positioning, and distribution.
 
